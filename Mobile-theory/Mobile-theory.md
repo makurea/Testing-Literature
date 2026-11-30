@@ -2543,7 +2543,7 @@ adb shell pm clear <package>
 adb shell pm list packages | grep <package>
 ```
 
-[🔄 К содержанию — главы](#виды-тестирования-глава)  
+[🔄 К содержанию — главы](#виды-тестирования-глава)    
 [🔼 К содержанию](#content)
 
 ---
